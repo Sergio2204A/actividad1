@@ -1,0 +1,27 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net9.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Folder Include="Src/Modules/Provider/Aplication/Services/" />
+    <Folder Include="Src/Modules/Provider/Domain/" />
+    <Folder Include="Src/Modules/Provider/Domain/Agregate/" />
+    <Folder Include="Src/Modules/Provider/Domain/Repositories/" />
+    <Folder Include="Src/Modules/Provider/Domain/ValueObject/" />
+    <Folder Include="Src/Modules/Provider/Infrastructure/" />
+    <Folder Include="Src/Modules/Provider/Infrastructure/Entity/" />
+    <Folder Include="Src/Modules/Provider/Infrastructure/Repository/" />
+    <Folder Include="Src/Modules/Provider/Ui/" />
+    <Folder Include="Src/Shared/Configuration/" />
+    <Folder Include="Src/Shared/Context/" />
+    <Folder Include="Src/Shared/contracts/" />
+    <Folder Include="Src/Shared/Helpers/" />
+    <Folder Include="Src/Shared/Ui/" />
+  </ItemGroup>
+
+</Project>
